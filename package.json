@@ -1,0 +1,40 @@
+{
+  "name": "multi-tenant-csv-export-api",
+  "version": "1.0.0",
+  "description": "Multi-Tenant CSV Export API with Functional Isolation Tests and Role-Based Access Control",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js",
+    "test": "jest --runInBand --detectOpenHandles --forceExit",
+    "test:isolation": "jest tests/isolation.test.js --runInBand --detectOpenHandles --forceExit"
+  },
+  "keywords": [
+    "multi-tenant",
+    "csv-export",
+    "rbac",
+    "jwt",
+    "express",
+    "postgresql",
+    "isolation-testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "pg-mem": "^2.8.1",
+    "supertest": "^7.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "verbose": true,
+    "testTimeout": 10000
+  }
+}
